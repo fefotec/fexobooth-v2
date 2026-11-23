@@ -4,7 +4,7 @@
 
 Aufgabenliste mit Prioritäten.
 
-## Felix-Hotline: Stand 09.11.2026
+## Felix-Hotline: Stand 23.11.2026
 
 - [x] Aktuellen Fonio-Export mit V2-Code und bestaetigten Antworten abgleichen;
   korrigierte Gesamtfassung in `support/HOTLINE_PROMPT_FELIX.md` erstellen.
@@ -13,15 +13,24 @@ Aufgabenliste mit Prioritäten.
   Designaenderungsregeln lokal eingearbeitet, Pruefungsuebergabe aktualisiert.
 - [x] Separate Kompaktfassung erstellt, 33,5 % kuerzer und 53 statische Checks
   bestanden. Vollstaendige Ausgangsfassung unveraendert erhalten.
-- [ ] Vor einem moeglichen Wechsel zur Kompaktfassung die dokumentierten
-  Gespraechsfaelle vergleichend in Fonio testen; sonst bisherige Fassung behalten.
-- [ ] Fonio-Aktionen und separate Startnachricht gegen
-  `support/HOTLINE_FELIX_PRUEFUNG.md` pruefen: falsche Template-SMS im App-Fall,
-  doppelte Rueckruf-Aktion, Mailbox-Zustimmung und Nummernuebernahme.
-- [ ] Klaeren, ob die Dateiversand-Aktion eine nicht auffindbare App-Nachbuchungs-Mail
-  ersetzen darf. Bis dahin keine neue Versandbefugnis fuer diesen Fall.
-- [ ] Ergaenzungen vom 09.11. in Fonio einspielen und dokumentierte Gespraechsfaelle
-  testen. Diese Ergaenzungen sind noch nicht veroeffentlicht/telefonisch getestet.
+- [x] Am 17.11. gelieferten Fonio-Text der Kompaktfassung zugeordnet. Wechselzeitpunkt
+  unbekannt; die Anrufe vom 09.-16.11. nicht fuer einen Versionsvergleich verwenden.
+- [ ] Dokumentierte Gespraechsfaelle mit bekannten Prompt-Fassungen vergleichend testen.
+- [x] Aktiven Prompt und relevante Fonio-Aktionen am 23.11. live geprueft.
+  Mailbox-Parameter beschreibt weiter Kundenzustimmung; separate Frage entfernt,
+  keine Zustimmung erfunden. Startnachricht und SMS-Konfiguration nicht umgebaut.
+- [x] Regeln zu Rueckruf-Erinnerung, Live-App-Paketfrage und automatischer
+  Nachbuchungs-Mail (Spam pruefen, kein Neuversand) in beiden Fassungen ergaenzt.
+- [x] Aktualisierte Kompaktfassung laut Christian am 17.11.2026 um 11:30 Uhr MEZ in Fonio aktiviert.
+- [x] Anrufe seit 17.11., 11:30 Uhr geprueft: 15 Felix-Gespraeche;
+  Befunde und Christians Priorisierung in der Pruefungsuebergabe festgehalten.
+- [x] Gezielte Klaerung unklarer Antworten und konkrete Ergebnispruefung ergaenzt;
+  aktualisierte Kompaktfassung am 23.11. gegen 12:40 Uhr MEZ in Fonio gespeichert
+  und nach Neuladen mit lokalem Stand abgeglichen. 40 statische Checks bestanden.
+- [ ] Neue Regeln an Anrufen ab 23.11.2026, 12:41 Uhr MEZ pruefen, besonders
+  App-Kopplung, "noch nicht", Nebengespraeche und bewusst spaeterer Test.
+- [ ] Vorschau-SMS/Team-SMS-Zuordnung und zu fruehes Weiterreden/Reset beobachten;
+  auf Christians Wunsch in dieser Aenderung nicht weiter bearbeitet.
 
 ## Release-Freigabe 07.09.2026: 2.4.73 — Fix fuer Box 210/008
 

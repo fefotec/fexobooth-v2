@@ -1,7 +1,42 @@
 # Felix: Prompt-Abgleich und Uebergabe
 
-Stand: 2026-11-09. Gueltig fuer die interne FexoBooth V2 und den deutschen
+Stand: 2026-11-23. Gueltig fuer die interne FexoBooth V2 und den deutschen
 Assistenten Felix, nicht automatisch fuer den niederlaendischen Mark.
+
+## Live-Aktualisierung vom 23.11.2026
+
+Auf Christians ausdruecklichen Auftrag direkt in Fonio gespeichert, gegen
+12:40 Uhr MEZ (Europe/Berlin). Speichern bestaetigt zwischen 12:39:48 und
+12:40:07 Uhr; danach Seite neu geladen und den vollstaendigen Feldinhalt erneut
+verglichen. Fuer einen eindeutigen Folgezeitraum Anrufbeginn ab 12:41 Uhr nutzen.
+
+- Aktive Datei: `HOTLINE_PROMPT_FELIX_KOMPAKT.md`. Vorher 55.128 Zeichen,
+  FNV32 820915727; nachher 56.023 Zeichen, FNV32 3252404025 (LF, trim).
+  Die Fonio-Anzeige zaehlt den abschliessenden Zeilenumbruch mit: 56.024 Zeichen.
+- Unklare oder widerspruechliche Antworten gezielt zum offenen Schritt klaeren;
+  vor Erfolg eine konkrete Ergebnisfrage. Eindeutiges Ja darauf akzeptieren,
+  Gaestegespraeche oder blosses Danke nicht. Bei "noch nicht" weiter abwarten.
+- Spaeteres Testen/Abbruch respektieren, Ergebnis aber nicht als geloest werten.
+- Separate Mailbox-Frage entfernt. Die vorhandene Aktionsbeschreibung definiert
+  `mailbox_ok` weiterhin als geaeusserte Kundenzustimmung. Daher ohne solche
+  Aussage `nein`, nur bei von sich aus ausdruecklicher Erlaubnis `ja`; keine
+  Zustimmung erfinden. Parameter, Webhook und Team-Ablauf nicht umkonfiguriert.
+- Langfassung inhaltlich synchronisiert. Vorschau-SMS, Startnachricht,
+  Wartezeiten und technische Runbooks in diesem Schritt unveraendert gelassen.
+- 40 statische Textpruefungen und `git diff --check` bestanden. Speicherung
+  nach Neuladen verifiziert; kein Testanruf und keine Kundenaktion ausgeloest.
+  Die tatsaechliche Befolgung ist erst an weiteren Gespraechen nachweisbar.
+
+Grundlage: 15 Felix-Anrufe seit 17.11., 11:30 Uhr bis zur Pruefung am 23.11.;
+sechs Rueckruf-Anrufe. Andere Sprachassistenten nicht Felix zurechnen.
+Im App-Anruf vom 19.11. wurde trotz "ich habe noch nicht" verabschiedet
+([Protokoll](https://app.fonio.ai/inbox?id=e69cd528-0496-4068-8e6a-ea63b5ebbb1b)).
+"Das werden wir ausprobieren" im USB-Anruf vom 21.11. ist ebenfalls keine
+Erfolgsbestaetigung, erlaubt aber einen Abschluss auf Kundenwunsch
+([Protokoll](https://app.fonio.ai/inbox?id=c75bc18f-04fb-434b-9148-d330f4071202)).
+Christian priorisiert die Klaerung unklarer Antworten; Vorschau-SMS und zu
+fruehes Weiterreden/Reset vorerst nicht weiter aendern. Technische
+Unveraenderbarkeit des Warteverhaltens ist damit nicht nachgewiesen.
 
 ## Ergebnis
 
@@ -11,11 +46,22 @@ Grundlage ist Christians vollstaendiger Fonio-Export vom 27.10.2026, ergaenzt
 um seine ausdruecklichen Antworten und den Abgleich mit dem lokalen V2-Code.
 Die bisherige lokale Datei ist durch diese abgeglichene Fassung ersetzt.
 
-Status: Christian bestaetigt am 09.11., dass die Fassung vom 27.10. seit dem
-27.10. in Fonio aktiv ist. Die Ergaenzungen vom 09.11. sind nur lokal erstellt
-und noch NICHT in Fonio eingespielt. Keine Telefon-, Hardware- oder Versandtests
-mit diesen Ergaenzungen durchgefuehrt.
+Versionsnachweis: Fuer die Oktober-Fassung hat Christian den Start am 27.10.
+bestaetigt. Der am 17.11. bereitgestellte Fonio-Text entspricht inhaltlich
+wortgleich der Kompaktfassung vom 09.11. Christian kann den Zeitpunkt des
+Wechsels auf diese fruehere Kompaktfassung nicht sicher angeben. Die 20
+Berichte vom 09.-16.11. (17 Felix, drei Mark) belegen
+Gespraechsverhalten, aber keine Wirkung der Kuerzung. Felix-Befunde in diesem
+Zeitraum keiner der Fassungen zurechnen; Mark separat behandeln.
 Der jeweilige Softwarestand der Kundenbox muss weiter beachtet werden.
+
+Nach dem Abgleich am 17.11. in beide lokalen Promptfassungen aufgenommen:
+Erinnerung nur auf ausdruecklichen Wunsch, keine feste App-Zuordnung zu
+Basis/Premium, automatische App-Nachbuchungs-Mail mit Hinweis auf den Spam-Ordner.
+Christian bestaetigt: Die aktualisierte Kompaktfassung mit diesen drei Regeln
+ist seit 17.11.2026, 11:30 Uhr (Europe/Berlin, 10:30 UTC) in Fonio live.
+Bei der Auswertung zaehlt der Gespraechsbeginn ab diesem Zeitpunkt, nicht der
+Eingang der Berichts-Mail. Die Aktivierung ist noch kein Gespraechstest.
 
 Pruefergebnis der Fassung vom 27.10.: 26/26 statische Textpruefungen bestanden (u. a. Menue vor
 Warten, kein alter Ausschaltablauf, Kassette vor Test, expliziter Druckstart,
@@ -45,9 +91,9 @@ unveraendert in `HOTLINE_PROMPT_FELIX.md`; nicht beide Fassungen zugleich einset
   keine Annahme, dass eine Prompt-Regel bereits durch Fonio-Einstellungen abgedeckt sei.
 - Weiter ueber dem 12.500-Zeichen-Hinweis. Eine kuerzere Gespraechssteuerung mit
   separater Wissensbasis waere ein eigener Umbau; hier nicht vorgenommen.
-- NICHT in Fonio eingespielt oder telefonisch getestet. Statische Abdeckung
-  garantiert keine gleich gute Modellbefolgung. Vor Austausch dieselben
-  Gespraechstestfaelle mit beiden Fassungen vergleichen; sonst bisherige Fassung behalten.
+- Kein kontrollierter Telefonvergleich dokumentiert. Statische Abdeckung
+  garantiert keine gleich gute Modellbefolgung. Fuer einen Vergleich dieselben
+  Gespraechstestfaelle mit jeweils verifizierter Fassung testen.
 
 ## Bestaetigte Ergaenzungen vom 09.11.2026
 
@@ -70,9 +116,9 @@ unveraendert in `HOTLINE_PROMPT_FELIX.md`; nicht beide Fassungen zugleich einset
   eine Freischaltung durch fexobox. Keine vollstaendige Selbstbedienung zusagen,
   keine Gebuehrenhoehe erfinden. Unveraenderter Dateineuversand ist keine Aenderung.
   Das ist keine pauschale Gebuehrenregel fuer Fehlerkorrekturen/fehlende Templates.
-- OFFEN: Darf die bestehende Dateiversand-Aktion eine nicht auffindbare
-  App-Nachbuchungs-Mail ersetzen? Nicht bestaetigt; bis zur Klaerung keine neue
-  Versandbefugnis, in diesem Fall Rueckruf anbieten.
+- Zur damals offenen App-Nachbuchungs-Mail gilt die Antwort vom 17.11.:
+  automatischer Versand, zuerst das bisherige Postfach einschliesslich Spam
+  pruefen lassen. Kein zweiter Versand durch Felix.
 
 ## Anrufpruefung 27.10. bis 08.11.2026
 
@@ -158,12 +204,20 @@ als freiwillig. Startnachricht separat auf diesen Widerspruch pruefen.
 | Druckerfenster blockiert | PIN-Ausgang falls vorhanden, dann Druckstau beheben |
 | Aelteres Foto vom Stick drucken | An Box nicht vorgesehen; kein erfundenes Menue |
 | Vorschau war bereits falsch | Rueckruf statt erneuter gleicher Vorschau |
-| Ja zum Rueckruf, Mailbox noch offen | Gesondert fragen; nicht automatisch mailbox_ok=ja |
+| Ja zum Rueckruf, keine Aussage zur Mailbox | Keine Zusatzfrage; mailbox_ok=nein, keine erfundene Kundenzustimmung |
+| Kunde erlaubt von sich aus eine Mailbox-Nachricht | mailbox_ok=ja; keine erneute Frage |
+| Nach App-Anweisung: "Ja ... ich habe noch nicht" | Schritt bleibt offen; unklaren Bezug gezielt klaeren, kein Erfolg/Abschied |
+| Danke oder Gespraech mit Gaesten statt Testergebnis | Eine konkrete Ergebnisfrage, keine komplette Anleitung wiederholen |
+| Eindeutiges Ja auf "Ist das Foto tatsaechlich ausgedruckt worden?" | Erfolg anerkennen, nicht erneut dieselbe Pruefung verlangen |
+| "Das werden wir spaeter ausprobieren" / ausdruecklicher Abbruch | Abschluss respektieren, Ergebnis als ungeprueft behandeln, keinen Rueckruf erzwingen |
+| Kunde wartet auf Rueckruf, fragt nur nach der Zeit | Keine Frist/Statusbehauptung, keine weitere Anforderung |
+| Kunde bittet ausdruecklich um Erinnerung | Einmal normaler Rueckrufablauf, Thema als Erinnerung kennzeichnen |
+| Ist die Live-App im Premium-/Basispaket enthalten? | Keine pauschale Zuordnung; Kunde prueft im Kundenbereich. Keine Aktion fuer die Auskunft |
 | Upload-Validierungsfehler | Keine USB-/Druckerdiagnose, Rueckruf |
 | QR fehlt, App-Buchung unklar | Zuerst App-Buchung im Kundenbereich klaeren, kein WLAN-/Reset-Ablauf |
 | App nicht gebucht, QR fehlt | Kostenpflichtige Nachbuchung erklaeren, nicht als Defekt behandeln |
 | App waehrend Versand/nach Ankunft gebucht, neue Datei fehlt auf Box | Nachbuchungs-Mail, unveraenderte settings.json nach Anleitung uebernehmen, QR danach ausdruecklich pruefen |
-| Nachbuchungs-Mail/Datei nicht auffindbar | Rueckruf, keine neue Versandbefugnis oder Template-SMS |
+| App-Nachbuchungs-Mail im Posteingang nicht gefunden | Automatischen Versand erklaeren; Spam im bisherigen Postfach pruefen. Gefunden: Mail-Anleitung; weiter unauffindbar: Rueckruf anbieten, kein Neuversand |
 | Datei korrekt aufgespielt/eingelesen, QR fehlt weiterhin | Rueckruf, kein erneutes Aufspielen oder Reset-Schleife |
 | App schon vor Versand gebucht, QR fehlt | Rueckruf nach Klaerung, keine Ursache erfinden |
 | QR auf Box vorhanden | Keine erneute Buchung; App starten, exaktes Box-WLAN, Pairing pruefen |

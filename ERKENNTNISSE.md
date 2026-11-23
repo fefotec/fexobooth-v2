@@ -6,6 +6,22 @@ Lessons Learned und Technologie-Entscheidungen für zukünftige Referenz.
 
 ## Technologie-Entscheidungen
 
+### Felix: Testergebnis statt Gespraechsbestaetigung (2026-11-23)
+
+- Die Regel "Erfolg erst nach bestaetigter Funktion" allein verhindert keine
+  voreiligen Abschiede: Im App-Anruf vom 19.11. blieb "ich habe noch nicht"
+  unbeachtet. Deshalb konkrete Ergebnisfrage und gezielte Klaerung des offenen
+  Schritts ergaenzt; eindeutiges Ja auf diese Frage darf weiterhin genuegen.
+- Spaeterer Test ist kein geloester Fall, aber auch kein Grund, den Anrufer
+  festzuhalten oder gegen seinen Wunsch einen Rueckruf anzufordern.
+- Christian streicht die separate Mailbox-Frage. Die vorhandene Fonio-Aktion
+  versteht `mailbox_ok` weiterhin als Kundenzustimmung: ohne geaeusserte Erlaubnis
+  `nein` uebergeben, statt durch eine Betriebsentscheidung Zustimmung zu erfinden.
+  Eine andere Parameterbedeutung waere eine gesonderte Schnittstellenaenderung.
+- Direkter Live-Austausch der Kompaktfassung am 23.11. gegen 12:40 Uhr MEZ,
+  nach Neuladen Textgleichheit geprueft. Statische Checks und Speicherung sind
+  kein Nachweis fuer tatsaechliche Modellbefolgung im Telefonat.
+
 ### Felix: Nachbuchung ist noch keine Freischaltung auf der Box (2026-11-09)
 
 - Christian bestaetigt den Wochenendfall: App nachgebucht, als die Box schon

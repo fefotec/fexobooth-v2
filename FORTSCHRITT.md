@@ -4,6 +4,37 @@ Chronologisches Protokoll aller Änderungen.
 
 ---
 
+## 2026-11-23 - Felix: Unklare Antworten klaeren, Prompt live ersetzt
+
+- Lang- und Kompaktfassung: gezielte Rueckfrage bei unklaren Antworten,
+  konkrete Ergebnispruefung vor Erfolg; spaeteren Test/Abbruch respektieren,
+  ohne eine erfolgreiche Loesung zu behaupten. Separate Mailbox-Frage entfernt,
+  bestehende Parameterbedeutung ohne erfundene Kundenzustimmung beibehalten.
+- Auf Christians Auftrag die Kompaktfassung gegen 12:40 Uhr MEZ direkt in
+  Fonio gespeichert. Nach Neuladen vollstaendigen Text erneut verglichen:
+  56.023 Zeichen / FNV32 3252404025 (LF, trim). Naechste Anrufpruefung ab 12:41.
+- 40 statische Textpruefungen und `git diff --check` bestanden. Kein Testanruf,
+  keine SMS/Versandaktion. SMS-Konfiguration, Wartezeiten und V2-Code unveraendert.
+- Pruefungsuebergabe, TODO und Erkenntnisse aktualisiert. Gespraechswirkung offen.
+
+---
+
+## 2026-11-17 - Felix: Versionsstand der Anrufpruefung
+
+Der bereitgestellte Fonio-Text entspricht der Kompaktfassung vom 09.11.;
+der Aktivierungszeitpunkt ist laut Christian nicht mehr sicher. Die Probleme in
+den Gespraechen vom 09.-16.11. bleiben Befunde, aber kein Vorher-nachher-Test.
+Nur Pruefnotizen und Aufgabenstand aktualisiert; keine Promptaenderung.
+
+Anschliessend nach Christians Antworten: Lang- und Kompaktfassung lokal ergaenzt.
+Rueckruf-Erinnerung nur auf ausdruecklichen Wunsch; bei Basis/Premium die konkrete
+App-Option im Kundenbereich pruefen lassen. Die settings.json-Mail geht nach der
+App-Nachbuchung automatisch raus; fehlt sie, zuerst Spam pruefen, kein Neuversand.
+Keine Versandaktion ausgeloest. Christian bestaetigt anschliessend den Live-Start
+der aktualisierten Kompaktfassung in Fonio: 17.11.2026, 11:30 Uhr MEZ.
+
+---
+
 ## 2026-11-09 - Separate Kompaktfassung fuer Felix
 
 - `support/HOTLINE_PROMPT_FELIX_KOMPAKT.md`: Wiederholungen und lange
