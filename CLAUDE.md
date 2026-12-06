@@ -6,7 +6,7 @@
 |------|------|
 | **Name** | Fexobooth V2 |
 | **Beschreibung** | Photobooth-Software für fexobox Mietgeräte |
-| **Stack** | Python 3.10+, CustomTkinter, OpenCV, Pillow, Flask, PyInstaller |
+| **Stack** | Python 3.11+, CustomTkinter, OpenCV, Pillow, Flask, PyInstaller |
 | **Ziel-Hardware** | Lenovo Miix 310 (1280×800, 4GB RAM, Offline-Betrieb) |
 | **Arbeitsumgebung erstellt** | 2026-02-05 |
 

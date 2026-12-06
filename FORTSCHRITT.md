@@ -4,6 +4,20 @@ Chronologisches Protokoll aller Änderungen.
 
 ---
 
+## 2026-12-06 - Sicherheits-Updates Pillow + certifi [SC-010]
+
+- Aus dem osv-scanner-Report: `requirements.txt` Mindestversionen angehoben,
+  Pillow 10.0.0 -> 13.0.0, certifi 2024.0.0 -> 2026.10.18.
+- Pillow-13-Bruchstellen gegen den Code geprueft (fromarray mode, I-Modus-PNG,
+  get_child_images, ImageCms, ImageMath, ExifTags.IFD.Makernote): nichts davon genutzt.
+- Pillow 13 braucht Python 3.11+: Hinweise in README, BUILD, CLAUDE.md,
+  `build_installer.bat`, `setup_new_tablet.bat` von 3.10 auf 3.11 gesetzt.
+- `python tests/alle_tests.py` mit Pillow 13.0.0 / certifi 2026.11.20 (Mac):
+  alles gruen bis auf den Windows-only-Test Belichtungsdiagnose (ctypes.WINFUNCTYPE).
+- Noch kein Release gebaut; die Flotte bekommt die Pakete erst mit dem naechsten Release.
+
+---
+
 ## 2026-11-23 - Felix: Unklare Antworten klaeren, Prompt live ersetzt
 
 - Lang- und Kompaktfassung: gezielte Rueckfrage bei unklaren Antworten,

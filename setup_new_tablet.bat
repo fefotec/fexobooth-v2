@@ -43,7 +43,7 @@ python --version >nul 2>&1
 if errorlevel 1 (
     echo Python ist nicht installiert!
     echo.
-    echo Bitte Python 3.10 oder höher installieren:
+    echo Bitte Python 3.11 oder höher installieren:
     echo https://www.python.org/downloads/
     echo.
     echo WICHTIG: Bei der Installation "Add Python to PATH" aktivieren!

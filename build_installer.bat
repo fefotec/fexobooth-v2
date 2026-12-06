@@ -7,7 +7,7 @@ REM Erstellt eine ausfuehrbare Distribution mit
 REM eingebettetem VLC fuer Hardware-Video-Decoding.
 REM
 REM Voraussetzungen:
-REM   - Python 3.10+ installiert
+REM   - Python 3.11+ installiert
 REM   - pip install -r requirements.txt
 REM   - .NET SDK 8 installiert (fuer die Nikon-Bridge)
 REM   - VLC Media Player installiert
@@ -31,7 +31,7 @@ REM ─────────────────────────�
 python --version >nul 2>&1
 if %errorlevel% neq 0 (
     echo FEHLER: Python nicht gefunden!
-    echo Bitte Python 3.10+ installieren und zum PATH hinzufuegen.
+    echo Bitte Python 3.11+ installieren und zum PATH hinzufuegen.
     pause
     exit /b 1
 )

@@ -10,7 +10,7 @@ Diese Anleitung beschreibt, wie man FexoBooth als installierbares Programm erste
 
 ### Voraussetzungen
 
-1. **Python 3.10+** mit pip
+1. **Python 3.11+** mit pip (Pillow 13 laeuft nicht mehr auf 3.10)
 2. **Inno Setup 6** - Download: https://jrsoftware.org/isdl.php
 3. Alle Python-Dependencies installiert (`pip install -r requirements.txt`)
 

@@ -6,6 +6,14 @@ Format basiert auf [Keep a Changelog](https://keepachangelog.com/de/1.0.0/).
 
 ---
 
+## [Unreleased] - Sicherheits-Updates (SC-010)
+
+- **Pillow >= 13.0.0** (vorher >= 10.0.0): schliesst u. a. kritische Luecken im
+  JPEG-Decoder. Pillow 13 braucht **Python 3.11+** (Build laeuft bereits auf 3.11).
+- **certifi >= 2026.10.18** (vorher >= 2024.0.0): kompromittierte Root-Zertifikate
+  aus dem CA-Bundle des OTA-Updaters entfernt.
+- Kein Code geaendert; alle genutzten Pillow-Funktionen sind in 13.0 unveraendert.
+
 ## [2.4.75] - 2026-11-03 - App-Kopplung überlebt Neustart, QR-Hinweis, Abschalt-Diagnose
 
 - **Pairing-Token bleibt pro Buchung gleich** (`src/gallery/server.py`,

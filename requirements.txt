@@ -3,7 +3,8 @@ customtkinter>=5.2.0
 
 # Bildverarbeitung
 opencv-python>=4.8.0
-Pillow>=10.0.0
+# Pillow 13 schliesst kritische Luecken (SC-010) und braucht Python 3.11+
+Pillow>=13.0.0
 
 # Video
 python-vlc>=3.0.0
@@ -19,7 +20,8 @@ cryptography>=41.0.0
 # OTA-Update: explizites CA-Bundle für PyInstaller-Builds.
 # Ohne certifi kann urllib im gepackten Build die GitHub-Zertifikate nicht
 # verifizieren (SSL: CERTIFICATE_VERIFY_FAILED).
-certifi>=2024.0.0
+# Ab 2026.10.18: kompromittierte Root-Zertifikate entfernt (SC-010)
+certifi>=2026.10.18
 
 # Developer Mode (CPU/RAM Monitoring)
 psutil>=5.9.0

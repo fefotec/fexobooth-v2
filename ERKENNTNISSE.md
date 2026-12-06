@@ -845,6 +845,15 @@ Betrifft: `_display_preview()`, `_build_flash_cache()`, `_show_main_preview()`, 
 
 ## Lessons Learned
 
+### Mindestversion in requirements.txt != ausgelieferte Version (06.12.2026)
+
+| | |
+|---|---|
+| **Problem** | osv-scanner meldete „Pillow 10.0.0“ und „certifi 2024.x“ als kritisch, obwohl der Build per `pip install` ohnehin die neuesten Pakete zieht. |
+| **Ursache** | Der Scanner liest bei `>=` die Untergrenze. Ohne Lockfile kann eine alte lokale Umgebung trotzdem alte Pakete in einen Build packen. |
+| **Loesung** | Untergrenzen auf die sicheren Versionen gehoben (SC-010): `Pillow>=13.0.0`, `certifi>=2026.10.18`. |
+| **Merke** | Pillow 13 laeuft nur auf **Python 3.11+**. Ein Rechner/Tablet mit Python 3.10 scheitert an `pip install -r requirements.txt` — Build-Umgebung muss 3.11+ sein (CI nutzt 3.11). |
+
 ### „Box erreichbar" heisst nicht „Handy darf Fotos holen" – Token ueberlebte keinen Neustart (02.11.2026)
 
 | | |
