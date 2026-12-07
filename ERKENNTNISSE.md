@@ -6,6 +6,33 @@ Lessons Learned und Technologie-Entscheidungen für zukünftige Referenz.
 
 ## Technologie-Entscheidungen
 
+### Felix: Gegenpruefung braucht Endgrund und Aktionsergebnis (2026-11-30)
+
+- Ein Abschied nach unklarem Testergebnis ist nicht automatisch ein vom Modell
+  gewaehltes Erfolgsende: Der Anruf vom 28.11. mit 19:49 Minuten erreichte das
+  Fonio-Zeitlimit. Der 56-Sekunden-Anruf vom 27.11. nach "KI" wurde dagegen
+  ausdruecklich vom Assistenten beendet. E-Mail-Zusammenfassung allein reicht nicht.
+- `HTTP Request erfolgreich gesendet` beweist keine Buchungszuordnung. In drei
+  live kontrollierten Rueckrufen waren `callback_recorded`, `booking_number_missing`
+  und `booking_not_found` zu unterscheiden; bei allen drei war Team-SMS-Versand
+  protokolliert. Dashboard-404 nicht als verlorenen Rueckruf ausgeben.
+- "App" kann im Kundengespraech das Box-Programm meinen. Vor Handyinstallation,
+  WLAN/QR und Upgradeberatung muss das betroffene Geraet eindeutig sein.
+- Vorhandene Regeln werden auch mit korrekt gespeicherter Promptfassung
+  verletzt. Mehr Wiederholungen sind kein nachgewiesener Fix; konkrete
+  Gespraechsfaelle gegen Geraetezuordnung, Abbruchgrenzen und Testergebnis pruefen.
+- NL-Mark getrennt bewerten. Christian bestaetigt am 30.11. dieselben WLAN-
+  und App-Nachbuchungsregeln fuer niederlaendische V2-Boxen; die Eskalation
+  bleibt dort E-Mail statt Mitarbeiter-Rueckruf. Produktwissen und
+  laenderspezifische Supportorganisation nicht pauschal gleichsetzen.
+- Nach Freigabe beide Prompts am 30.11. gegen 12:28 Uhr MEZ aktualisiert und
+  nach Neuladen mit den lokalen Fassungen verglichen. Geraetezuordnung,
+  konkrete Ergebnispruefung und technische Grenzen gezielt praezisiert;
+  niederlaendische FAQs und E-Mail-Eskalation unveraendert erhalten. Neuer
+  gemeinsamer Anruf-Stichtag 12:29 Uhr; 76 statische Checks ersetzen keine
+  Gespraechstests. Marks alter Zehn-Minuten-Ausschaltablauf war noch enthalten
+  und wurde auf den bereits bestaetigten PIN-/Druckauftragsablauf umgestellt.
+
 ### Felix: Testergebnis statt Gespraechsbestaetigung (2026-11-23)
 
 - Die Regel "Erfolg erst nach bestaetigter Funktion" allein verhindert keine

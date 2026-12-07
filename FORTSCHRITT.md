@@ -18,6 +18,43 @@ Chronologisches Protokoll aller Änderungen.
 
 ---
 
+## 2026-11-30 - Felix und Mark auf Auftrag in Fonio aktualisiert
+
+- Box-Aufnahmeprogramm/Handy-App abgegrenzt, Klaerung unklarer Antworten und
+  bestehende Grenzen fuer Reset, USB, PIN und Kassettendiagnose praezisiert.
+  Keine Ursache fuer die gemeldeten weissen Aufnahmebilder behauptet.
+- Mark: gleiche bestaetigte WLAN-/Nachbuchungsregeln, aber E-Mail-Eskalation;
+  alten Zehn-Minuten-Ausschaltablauf korrigiert. Sonstige FAQs unveraendert.
+- Felix-Langfassung synchronisiert, Mark erstmals lokal unter
+  `support/HOTLINE_PROMPT_MARK.md` dokumentiert, Originalexport gesichert.
+- Beide gegen 12:28 Uhr MEZ in Fonio gespeichert und nach Neuladen vollstaendig
+  verglichen: Felix 59.187 / FNV32 3302292456; Mark 51.316 / 3523079681 (LF, trim).
+  Gemeinsamer Folgezeitraum fuer Anrufe: 30.11.2026 ab 12:29 Uhr MEZ.
+- 76 statische Text-/Erhaltungschecks und `git diff --check` bestanden.
+  Keine Testanrufe/Kundenaktionen, keine Aenderung an V2-Software, Startnachrichten,
+  Fonio-Aktionen oder Zeitlimits. Gespraechswirkung muss separat geprueft werden.
+
+---
+
+## 2026-11-30 - Felix: Folgepruefung ohne Promptaenderung
+
+- 34 neue Berichte vollstaendig gelesen: 28 Felix, sechs Mark separat.
+  Fonio bestaetigt 28 Felix-Anrufe ab 23.11., 12:41 Uhr MEZ, null archivierte.
+  Fuenf ohne protokollierten Kundenbeitrag; 15 mit Rueckrufaktion.
+- Live-Prompt ausgelesen: weiterhin identisch zur Kompaktfassung vom 23.11.
+  (56.023 Zeichen / FNV32 3252404025 normalisiert). Kritische Anrufe und drei
+  Rueckrufergebnisse direkt geprueft, keine unabhaengige Audioauswertung.
+- Wesentlich: Box-Programm mit Handy-App verwechselt; Abschied nach "KI";
+  Hardware-Umwege, Reset-Schleifen und fehlende USB-Fallback-Erklaerung.
+  Der 19:49-Minuten-App-Umweg endet laut Fonio am Zeitlimit, nicht geloest.
+- Wiederkehrenden weissen Aufnahmebildschirm als separaten V2-Pruefbedarf
+  erfasst, ohne Ursache zu behaupten. Christian bestaetigt fuer NL dieselben
+  WLAN-/App-Nachbuchungsregeln wie DE; Eskalation bleibt dort E-Mail, kein Rueckruf.
+- Nur Pruefungsuebergabe, TODO, Erkenntnisse und Fortschritt aktualisiert.
+  Promptdateien, Fonio-Konfiguration, Kundenaktionen und Software unveraendert.
+
+---
+
 ## 2026-11-23 - Felix: Unklare Antworten klaeren, Prompt live ersetzt
 
 - Lang- und Kompaktfassung: gezielte Rueckfrage bei unklaren Antworten,

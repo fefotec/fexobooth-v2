@@ -1,7 +1,197 @@
 # Felix: Prompt-Abgleich und Uebergabe
 
-Stand: 2026-11-23. Gueltig fuer die interne FexoBooth V2 und den deutschen
+Stand: 2026-11-30. Gueltig fuer die interne FexoBooth V2 und den deutschen
 Assistenten Felix, nicht automatisch fuer den niederlaendischen Mark.
+
+## Live-Aktualisierung vom 30.11.2026
+
+Christian beauftragt nach der Folgepruefung: "trag das jewils bei fonio ein!"
+Beide Assistenten getrennt aktualisiert, keine deutsche Rueckrufaktion nach
+Niederlande uebernommen. Gemeinsamer eindeutiger Folgezeitraum: **Anrufbeginn
+ab 30.11.2026, 12:29 Uhr MEZ / 11:29 UTC**.
+
+| Assistent | Lokale aktive Datei | Gespeichert am 30.11. (MEZ) | Zeichen / FNV32, LF und trim |
+|---|---|---|---|
+| Felix / fexobox Technik | `HOTLINE_PROMPT_FELIX_KOMPAKT.md` | zwischen 12:27:52 und 12:28:03 | 59.187 / 3302292456 |
+| Mark / fexobox Niederlande | `HOTLINE_PROMPT_MARK.md` | zwischen 12:28:13 und 12:28:27 | 51.316 / 3523079681 |
+
+Die UI zaehlt jeweils den letzten Zeilenumbruch mit: 59.188 und 51.317.
+Vor Schreiben beide Felder gegen die zuvor gelesenen Fassungen geprueft;
+nach Speichern jeweils neu geladen und vollstaendigen Feldinhalt erneut mit
+der lokalen Datei verglichen. Speicherung und sichtbare Agentenzuordnung
+verifiziert. Vorher: Felix 56.023 / 3252404025; Mark 44.872 / 1238781415.
+Marks unveraenderter Vorher-Export liegt unter
+`snapshots/HOTLINE_PROMPT_MARK_2026-11-30_VORHER.md`.
+
+- Beide: Box-Aufnahmeprogramm und Handy-App vor der Ablaufwahl unterscheiden;
+  bei weissem Bild innerhalb der Fotoserie keine Handyinstallation/QR-Diagnose,
+  keine unbelegte Ursache oder normale Verarbeitungsdauer behaupten.
+- Gezielte Klaerung von "KI" / "glaube ich" / wiederholter Anweisung;
+  kein Abschied oder Erfolg daraus ableiten, ausdruecklichen Abbruch respektieren.
+- Reset-Grenzen, kein pauschales Ziehen aller USB-Stecker, keine Fehlerdiagnose
+  allein aus physischem USB-Blinken; PIN nennen statt erfragen, Papier- und
+  Farbkassette trennen, interne Speicherung und Downloadweg nicht auslassen.
+- Felix: Rueckruf erst nach Angebot/Zustimmung, nicht allein wegen fehlender
+  Buchungsnummer; bekanntes Thema uebernehmen. Aktuelles Ergebnisbild vor
+  pauschaler Nachdruck-Ablehnung von aelteren Aufnahmen unterscheiden.
+  Langfassung inhaltlich synchronisiert. E, F und H unveraendert erhalten.
+- Mark: bestaetigte WLAN-Daten, App-Nachbuchung/settings.json, Spampruefung,
+  sichtbarer Box-QR und gestartete Handy-App. Online-Galerie nach Rueckversand
+  getrennt. Alte zehnminuetige Ausschaltanweisung durch PIN-Ausgang und
+  eingeschaltetes Abarbeiten alter Druckauftraege ersetzt. E-Mail-Eskalation
+  und gesamte FAQ-/Preis-/Rueckgabe-/Firmeninfo-Sektion unveraendert erhalten.
+- 76/76 statische Text-/Erhaltungspruefungen bestanden, `git diff --check`
+  ohne Fehler. Keine Testanrufe oder Kundenaktionen ausgeloest. Startnachrichten,
+  Fonio-Aktionen, maximale Dauer und V2-Software nicht geaendert. Speicherung
+  und Textpruefung beweisen noch keine erfolgreiche Befolgung im Gespraech.
+- Die Prompts bleiben ueber Fonios 12.500-Zeichen-Hinweis. Kein eigenstaendiger
+  Umbau in eine Wissensbasis und keine ungepruefte Kuerzung vorgenommen.
+
+[Felix in Fonio](https://app.fonio.ai/agents/97e23c74-f5b7-4e74-ad55-db264ff47fd0/prompt),
+[Mark in Fonio](https://app.fonio.ai/agents/cabd5ccd-3c7a-4e20-8571-c1af1af52131/prompt).
+
+## Folgepruefung vom 30.11.2026
+
+### Umfang und Versionsnachweis
+
+- Zeitraum: ab 23.11.2026, 12:41 Uhr MEZ (11:41 UTC), bis zur Pruefung am
+  30.11. Gmail-Suche nach `subject:"Anruf bei Technik-KI"` fuer 23.-30.11.:
+  34 Berichte vollstaendig gelesen, keine weitere Ergebnisseite.
+- Davon 28 Felix und sechs Mark. Fonio mit Agent `fexobox Technik` und exakt
+  diesem Zeitfilter: 28 Ergebnisse, zusaetzlich null archivierte Ergebnisse.
+  Felix-Verteilung: 23.11. drei, 25.11. zwei, 26.11. sieben, 27.11. sieben,
+  28.11. neun. Keine neuen Felix-Eintraege am 29./30.11. zum Pruefzeitpunkt.
+- Fuenf Felix-Protokolle enthalten keine Anruferzeile; das beweist nicht,
+  dass auf der Leitung kein Ton vorhanden war. 23 enthalten Kundenbeitraege.
+  In 15 Gespraechen jeweils eine Ausfuehrung von `Rueckruf anfordern`.
+- Aktiven Fonio-Prompt am 30.11. aus dem Feld gelesen: weiterhin 56.024 Zeichen,
+  normalisiert 56.023 / FNV32 3252404025, identisch mit der lokalen Kompaktfassung
+  vom 23.11. Kein kontrollierter Vorher-nachher-Test und kein historischer
+  Konfigurationsnachweis fuer jede einzelne Gespraechsminute.
+- Grundlage sind Transkripte; kritische Stellen, Endgruende und drei
+  Rueckrufergebnisse zusaetzlich direkt in Fonio kontrolliert. Keine unabhaengige
+  Audioauswertung. Mail-Eingangszeit/Detaildatum nicht als Anrufbeginn ausgeben;
+  die Fonio-Liste zeigt den frueheren Beginn.
+
+### Wichtigste Befunde
+
+1. **Box-Programm mit Handy-App verwechselt.** Am 28.11., Beginn 17:05 Uhr,
+   beschreibt der Kunde einen weissen Bildschirm nach Foto 1. Selbst nach
+   "Die App ist auf dem Tablet installiert" verlangt Felix die Handy-App,
+   WLAN und QR-Kopplung. Erst bei 7:36 kommt der Kunde auf das eigentliche
+   Problem zurueck. Die pauschale Prompt-Verzweigung "App-Fragen direkt zu I"
+   braucht eine Geraeteabgrenzung; die Aufnahme an der Box darf nicht von einer
+   Handy-App abhaengig dargestellt werden.
+   [Anruf, 19:49 Minuten](https://app.fonio.ai/inbox?id=d7ad3858-a1db-4dfc-b25e-d605a89e9128).
+   Bei 18:13 folgt nur "Glaube ich" auf die Druckfrage. Kein bestaetigter
+   Ausdruck, kein Rueckruf. **Fonio beendet bei 19:49 wegen maximaler
+   Gespraechsdauer**, nicht wegen nachgewiesener Loesung. Der Schluss ist
+   daher kein Beleg fuer ein absichtliches vorzeitiges Erfolgsende durch Felix.
+
+2. **Unklare Antwort fuehrt weiterhin zum Abschied.** Am 27.11., 14:28 Uhr,
+   bestaetigt der Kunde die Buchungsnummer. Auf die Problemfrage steht nur
+   "KI" im Transkript, dann verabschiedet sich Felix. Fonio-Endgrund:
+   "Assistent hat das Gespraech beendet", Dauer 0:56. Hier fehlt die am
+   23.11. eingefuehrte gezielte Klaerung.
+   [Kurzer Anruf](https://app.fonio.ai/inbox?id=379296c4-0dbd-4437-924d-cf4dbd92c6d8).
+   Der folgende Anruf derselben Nummer beschreibt den ausgefallenen Drucker:
+   [Folgeanruf](https://app.fonio.ai/inbox?id=3cd2ec5a-42cf-4e57-9b59-aad64cf801d1).
+
+3. **Unbelegte Hardware-Anweisungen trotz vorhandener Grenzen.** Am 26.11.
+   fragt Felix trotz "komplett dunkel" nach Bildschirmsymbolen, wertet das
+   blosse Wiederholen von "Blitzsymbol" als Sichtbestaetigung und laesst
+   schliesslich alle USB-Stecker herausziehen/wieder einstecken sowie den
+   Verteiler vom Strom trennen. Diese Schritte stehen nicht im freigegebenen
+   Dunkelbild-Ablauf. Nicht mit erlaubtem Umstecken des Foto-USB-Sticks verwechseln.
+   [Schwarzes Display, 8:11 Minuten](https://app.fonio.ai/inbox?id=2e63b8eb-4484-47d4-a148-72221f8fd4e0).
+   Im Drucker-Folgeanruf vom 27.11. laesst Felix trotz stabilem rotem Schalter
+   die ganze Box ausstecken; Runbook A sieht hier Drucker-Einschalten und
+   bei weiter schwarzem Druckerdisplay Rueckruf vor.
+
+4. **Reset-Schleifen und ungesicherte Deutungen.** Am 25.11. dauert ein Fall
+   17:46 Minuten, inklusive erneutem Hard-Reset nach dem ersten Neustart;
+   "D steht fuer den Betriebsmodus" ist im Prompt nicht belegt.
+   [Anruf](https://app.fonio.ai/inbox?id=74c52277-fe1a-4f68-8566-e77782c6087e).
+   Am 26.11. wird kurzes Druecken als Ausschalten beschrieben und spaeter das
+   Blinken des physischen USB-Sticks als Verbindungsfehler behandelt. Der
+   freigegebene USB-Ablauf bezieht sich dagegen auf Statussymbol und Warntext
+   am Tablet. Nach Hard-Reset wird nochmals ein Neustart vorgeschlagen.
+   [Fotoaufnahme, 10:25 Minuten](https://app.fonio.ai/inbox?id=bb26e484-6f2b-4cd4-b1f5-ff4da6e220a0).
+
+### Weitere Abweichungen und positive Stellen
+
+- 28.11., Papierstau: Felix fordert den Kunden auf, die vier PIN-Ziffern
+  vorzulesen, statt bei sichtbarem PIN-Feld 2015 anzuleiten. Anschliessend
+  erfindet er Schliessen durch Antippen des Fehlerfensters. Am Ende erkennt
+  er den fortbestehenden Fehler und fordert einen Rueckruf an.
+  [Anruf](https://app.fonio.ai/inbox?id=dd36cd73-ce79-49df-b5cd-5cda4b1ce1f6).
+- 26.11., Papierkassette: nach dem richtigen STOP-Klappen-Hinweis folgen
+  Vermutung einer falschen Kassette und unbelegte Entriegelungsanweisungen;
+  die vorgesehene Bildanleitung wird nicht genutzt.
+  [Anruf](https://app.fonio.ai/inbox?id=e8a5f24d-9bbd-4be8-a766-e6939abbcaf9).
+- 23.11., USB bleibt unerkannt: Rueckruf statt Erklaerung der internen
+  Speicherung, des moeglichen Weiterbetriebs und des E-Mail-/Downloadwegs
+  nach Runbook B. Diese fachlichen Regeln sind bereits bestaetigt.
+  [Anruf](https://app.fonio.ai/inbox?id=78f46c4b-210d-4841-a784-17fd7331270a).
+- 28.11., traege Box: mehrfach "Ich bin noch nicht so weit", dennoch weitere
+  Ergebnisfragen; anschliessend erneuter Anruf. Warteverhalten bleibt ein
+  Befund, wird nicht entgegen Christians bisheriger Priorisierung umgebaut.
+  [Anruf](https://app.fonio.ai/inbox?id=f6c5c05b-581a-4333-945f-cf7f2f032dad).
+- Positiv: Am 26.11. folgt auf "Ich glaube, jetzt funktioniert's" ein echter
+  weiterer Fototest; dessen erneutes Scheitern wird erkannt, nicht als geloest
+  gewertet. Die Designaenderung wird am selben Tag korrekt als kostenpflichtig
+  und durch fexobox freizuschalten beschrieben.
+  [Designanruf](https://app.fonio.ai/inbox?id=ee2ef0b1-20ab-4c60-8cd5-9776aeaec507).
+- "Kopie" am 28.11.: Aussage zu alten Bildern entspricht der Regel, aber
+  Felix klaert nicht, ob der Kunde noch im aktuellen Ergebnisbild ist.
+  Vor pauschalem Ausschluss mit dem bereits bestaetigten Multiprint-Fall abgrenzen.
+  [Anruf](https://app.fonio.ai/inbox?id=a41ddda2-6d2c-45c8-868e-e5702339b6ee).
+
+### Aktionen und technische Abgrenzung
+
+- Drei Rueckrufaktionen direkt aufgeklappt: einmal `callback_recorded` /
+  `recorded=true`, einmal `booking_number_missing`, einmal `booking_not_found`.
+  In allen drei Faellen steht danach ein Team-SMS-Versand im Fonio-Protokoll.
+  Bei fehlender/unbekannter Nummer scheitert der Dashboard-Eintrag mit 404;
+  das ist **kein Beleg fuer einen verlorenen Rueckruf**. SMS-Protokoll ist
+  wiederum kein Nachweis, dass der Mitarbeiter schon zurueckgerufen hat.
+- Im Fall mit fehlender Buchungsnummer wird die Aktion bei 0:45 ausgefuehrt,
+  erst bei 0:47 angeboten und bei 0:59 vom Kunden gewuenscht. Allein "Im
+  Display kann ich nichts ablesen" rechtfertigt nicht, die Diagnose auszulassen.
+  [Anruf](https://app.fonio.ai/inbox?id=8d48d209-a150-40ef-93ed-d43caa866a64).
+- Zwei unterschiedliche Buchungen melden am 26./28.11. weisse Bilder bzw.
+  lange Wartezeiten innerhalb der Fotoserie. Das ist auch ein moeglicher
+  V2-Software-/Geraetefall. Boxzuordnung, Versionen und Dev-Logs fehlen;
+  gemeinsame Ursache, Kamera-, Speicher- oder Lichtfehler nicht behaupten.
+
+### Niederlande: am 30.11. bestaetigte Abgrenzung
+
+Sechs Mark-Berichte separat gelesen, nicht als Fehlverhalten der deutschen
+Promptfassung gewertet. Vier Anrufe derselben Nummer am 27.11. drehen sich um
+WLAN/QR: wechselndes Passwort und angebliche Aufkleber, keine Frage nach spaeter
+Nachbuchung/settings.json; im letzten Gespraech Erfolg behauptet, obwohl der
+Kunde erst ausprobieren will.
+[WLAN](https://app.fonio.ai/inbox?id=75bbcccc-46f0-44fc-abc0-50082a1c0421),
+[QR](https://app.fonio.ai/inbox?id=47eb642c-8a12-4720-9cc4-6e006ebf82cd).
+Zwei Druckerfaelle vom 28.11. enden mit E-Mail-Verweis statt Rueckruf; einer
+enthaelt die Aussage, ausserhalb der Oeffnungszeiten gebe es keine weitere
+telefonische Hilfe. Christian hat die beiden Multiple-Choice-Fragen beantwortet:
+
+- Fuer niederlaendische V2-Boxen gelten dieselben App-Regeln wie in Deutschland:
+  WLAN `fexobox-gallery`, Passwort `fotobox123`, bei spaeter Nachbuchung neue
+  settings.json nach E-Mail-Anleitung aufspielen. Die Behauptung wechselnder
+  Passwoerter und die fehlende Nachbuchungspruefung sind damit fachliche Fehler.
+- In den Niederlanden bleibt E-Mail der vorgesehene Eskalationsweg. Das fehlende
+  Rueckrufangebot deshalb **nicht** als Fehler werten und keine deutsche
+  Rueckrufaktion ungefragt in Mark uebernehmen. Diese Antwort bestaetigt keine
+  konkrete Reaktionsfrist, Mailadresse oder Oeffnungszeit.
+
+[Druckerfall](https://app.fonio.ai/inbox?id=70c3b71a-3844-44f5-b602-bd320999b042).
+
+**Stand bei Abschluss der Analyse:** Zunaechst nur Pruefungsdokumentation
+aktualisiert. Anschliessend von Christian freigegebene Promptaenderungen siehe
+Live-Aktualisierung oben. Kein V2-Code und keine Kundenaktionen geaendert.
+Belastbare Gespraechstests und Auswertung neuer Anrufe bleiben erforderlich.
 
 ## Live-Aktualisierung vom 23.11.2026
 

@@ -4,7 +4,7 @@
 
 Aufgabenliste mit Prioritäten.
 
-## Felix-Hotline: Stand 23.11.2026
+## Felix-Hotline: Stand 30.11.2026
 
 - [x] Aktuellen Fonio-Export mit V2-Code und bestaetigten Antworten abgleichen;
   korrigierte Gesamtfassung in `support/HOTLINE_PROMPT_FELIX.md` erstellen.
@@ -27,8 +27,23 @@ Aufgabenliste mit Prioritäten.
 - [x] Gezielte Klaerung unklarer Antworten und konkrete Ergebnispruefung ergaenzt;
   aktualisierte Kompaktfassung am 23.11. gegen 12:40 Uhr MEZ in Fonio gespeichert
   und nach Neuladen mit lokalem Stand abgeglichen. 40 statische Checks bestanden.
-- [ ] Neue Regeln an Anrufen ab 23.11.2026, 12:41 Uhr MEZ pruefen, besonders
-  App-Kopplung, "noch nicht", Nebengespraeche und bewusst spaeterer Test.
+- [x] Folgepruefung am 30.11.: 28 Felix-Anrufe seit 23.11., 12:41 Uhr MEZ,
+  in Gmail gelesen und Anzahl in Fonio bestaetigt; null archivierte Anrufe.
+  Aktiver Prompt weiterhin identisch. Befunde mit Quellen in der Pruefungsuebergabe.
+- [x] Nach Freigabe Box-Programm/Handy-App vor der Runbook-Auswahl abgegrenzt,
+  betroffene Regeln praezisiert; Felix am 30.11. gegen 12:28 Uhr MEZ gespeichert
+  und nach Neuladen gegen lokale Kompaktfassung verifiziert. Langfassung synchron.
+- [ ] Neue Anrufe ab 30.11., 12:29 Uhr MEZ pruefen; Fehlerfaelle vom 26.-28.11.
+  als Gespraechstests nutzen (unklare Antwort, dunkles Display, Reset-Grenze,
+  PIN-Ausgang, USB-Ausfall, aktuelles Ergebnis/alte Fotos). Statische Textchecks
+  allein sind kein Nachweis fuer erfolgreiche Modellbefolgung.
+- [ ] Weisses Bild innerhalb der Fotoserie am 26./28.11. anhand Boxzuordnung,
+  Softwareversion und Dev-Logs untersuchen; keine Ursache aus Telefonaten ableiten.
+- [x] NL-Abgrenzung am 30.11. von Christian bestaetigt: gleiche WLAN- und
+  App-Nachbuchungsregeln wie DE, aber weiterhin E-Mail statt Mitarbeiter-Rueckruf.
+- [x] Mark-App-Ablauf und relevante technische Grenzen am 30.11. korrigiert,
+  gegen 12:28 Uhr MEZ in Fonio gespeichert und nach Neuladen verifiziert;
+  E-Mail statt Rueckruf beibehalten. Aktuelle lokale Datei und Vorher-Snapshot angelegt.
 - [ ] Vorschau-SMS/Team-SMS-Zuordnung und zu fruehes Weiterreden/Reset beobachten;
   auf Christians Wunsch in dieser Aenderung nicht weiter bearbeitet.
 
