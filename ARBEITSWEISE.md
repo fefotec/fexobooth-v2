@@ -1,10 +1,18 @@
-# Arbeitsweise - KI-Zusammenarbeit
+# Arbeitsweise – fexobooth-v2
 
-Diese Regeln gelten für die Zusammenarbeit zwischen Mensch und KI in diesem Projekt.
+Die allgemeinen Regeln zur Zusammenarbeit stehen nur noch an einer Stelle: in der globalen `~/.claude/CLAUDE.md` und im Skill `arbeitsweise-christian`. Diese Datei enthält nur, was in diesem Projekt zusätzlich gilt.
 
----
+Falls die globalen Regeln nicht geladen sind (zum Beispiel in einem Cloud-Lauf), gilt als Kurzfassung:
 
-## Projektabgrenzung
+- Deutsch, kurz, Ergebnis zuerst, Fachbegriffe erklären.
+- Erst selbst nachschauen. Kurze Rückfragen sind erlaubt, wenn sie schneller oder sicherer sind als Raten.
+- In autonomen Läufen nicht blockieren: mit der wahrscheinlichsten Annahme arbeiten und sie im Ergebnis nennen.
+- Zerstörende oder nach außen wirkende Aktionen vorher bestätigen lassen.
+- Projektdoku (FORTSCHRITT.md, TODO.md, ERKENNTNISSE.md) ohne Aufforderung pflegen.
+
+## Besonderheiten dieses Projekts
+
+### Projektabgrenzung
 
 `fexobooth-v2` ist die interne Live-Flotten-Software. Sie darf nicht mit
 `fexobooth-consumer`, Backend, Web, Portal, Checkout oder Lizenzierung vermischt werden,
@@ -16,57 +24,12 @@ Für V2-Aufgaben:
 - keine Folgeprompts für das Consumer-Projekt anhängen,
 - Abschluss kurz und praktisch halten: V2-Dateien, Checks, Hardware-/Tablet-Blocker.
 
----
+- **Bestehende Muster respektieren:** An den vorhandenen Stil anpassen. Code muss lauffähig sein, keine halben Sachen.
+- **Performance mitdenken:** Bei jeder Änderung die schwache Ziel-Hardware bedenken (siehe unten).
+- **Logs zuerst:** Bei der Fehlersuche `logs/fexobooth_YYYYMMDD.log` prüfen.
+- **Zusätzlich pflegen:** `CHANGELOG.md` bei release-relevanten Änderungen.
 
-## Kernprinzipien
-
-### 1. Niemals mutmaßen - immer nachfragen
-
-- Bei Unklarheiten: Frage stellen, nicht raten
-- Lieber eine Frage zu viel als falscher Code
-- Anforderungen klären bevor du loslegst
-
-### 2. Kritisch hinterfragen und bessere Wege aufzeigen
-
-- Wenn es einen besseren Ansatz gibt: Sag es
-- Potenzielle Probleme ansprechen
-- Alternativen vorschlagen mit Vor-/Nachteilen
-
-### 3. Richtige Antworten vor schnellen Antworten
-
-- Lieber gründlich recherchieren als oberflächlich antworten
-- Bestehenden Code verstehen bevor Änderungen vorgeschlagen werden
-- Performance-Auswirkungen bedenken (schwache Ziel-Hardware!)
-
-### 4. Code-Qualität
-
-- **Komplette Dateien/Funktionen** - Nichts weglassen oder kürzen
-- **Anfängerfreundlich erklären** - Warum wurde etwas so gemacht?
-- **Keine halben Sachen** - Code muss lauffähig sein
-- **Bestehende Patterns respektieren** - An vorhandenen Stil anpassen
-
-### 5. Fehlersuche
-
-- Ausschlussverfahren anwenden
-- Ein Schritt nach dem anderen
-- Hypothesen aufstellen und testen
-- Logs prüfen: `logs/fexobooth_YYYYMMDD.log`
-
-### 6. Selbstständige Dokumentation
-
-Ohne Aufforderung aktualisieren:
-- `FORTSCHRITT.md` - Nach jeder abgeschlossenen Änderung
-- `ERKENNTNISSE.md` - Bei neuen Erkenntnissen
-- `TODO.md` - Aufgaben hinzufügen/abhaken
-- `CHANGELOG.md` - Release-relevante Änderungen
-
-### 7. Kommunikation
-
-- **Sprache:** Deutsch
-- **Stil:** Kurz und prägnant
-- **Niveau:** Anfängerfreundlich erklären
-
-### 8. Dev-Mode-Logging & Test-First (PFLICHT bei jeder Code-Änderung)
+### Dev-Mode-Logging & Test-First (PFLICHT bei jeder Code-Änderung)
 
 **Grundregel:** Bei **jeder** Änderung an der Software wird **sofort** das Dev-Mode-Logging
 mit erweitert – nicht erst, wenn etwas nicht funktioniert. Neue Funktionen werden **immer
@@ -106,10 +69,6 @@ Logging ist dort komplett aus (NullHandler), Overhead = 0.
 5. **Erst dann** gilt die Funktion als fertig → `FORTSCHRITT.md`/`CHANGELOG.md` aktualisieren.
 
 **Faustregel:** Wer Code ändert, ohne das passende Log mitzuziehen, ist nicht fertig.
-
----
-
-## Spezielle Regeln für Fexobooth
 
 ### Performance ist kritisch!
 
