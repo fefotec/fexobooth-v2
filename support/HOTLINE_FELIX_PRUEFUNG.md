@@ -1,7 +1,103 @@
 # Felix: Prompt-Abgleich und Uebergabe
 
-Stand: 2026-11-30. Gueltig fuer die interne FexoBooth V2 und den deutschen
+Stand: 2026-12-07. Gueltig fuer die interne FexoBooth V2 und den deutschen
 Assistenten Felix, nicht automatisch fuer den niederlaendischen Mark.
+
+## Folgepruefung vom 07.12.2026
+
+### Umfang und aktiver Stand
+
+- Gmail buero@fexon.de: Suchzeitraum 30.11.-07.12., 13 Berichte mit Betreff
+  "Anruf bei Technik-KI", alle vollstaendig gelesen, keine weitere Ergebnisseite.
+  Alle 13 stammen von Felix am 03.-05.12.; zwei ohne transkribierten
+  Anruferbeitrag. Keine neueren Anrufe in der sichtbaren Fonio-Liste.
+- Zusaetzlich acht franzoesische Berichte vom 30.11.-03.12. gelesen;
+  getrennt von Felix bewerten. Einer davon liegt vor dem gemeinsamen
+  Aktivierungszeitpunkt am 30.11., 12:29 Uhr. Keine neuen Mark/NL-Berichte
+  in diesen Suchergebnissen; keine Aussage ueber ungepruefte Archive.
+- Aktives Felix-Promptfeld direkt in Fonio gelesen: normalisiert 59.187
+  Zeichen / FNV32 3302292456, identisch mit der dokumentierten Fassung vom
+  30.11. Allgemeine Spracheinstellung: Deutsch. Keine Nacht-Rueckrufregel
+  im Prompt oder in der sichtbaren Regeln-Seite. Weiterhin Formulierung
+  "Wir rufen Sie so schnell wie moeglich zurueck" und keine Servicezeiten.
+  Die spaeter besprochene Nacht-Absicherung ist in diesem Prompt nicht enthalten.
+- Gespraechstranskripte, nicht unabhaengig angehoertes Audio. Endgrund des
+  vorzeitigen Abschieds sowie beide Rueckruf-Faelle direkt in Fonio geprueft.
+  Nachstehende Uhrzeiten sind Anrufbeginn laut Liste, nicht Mail-Eingang.
+  Aktueller Prompt belegt keinen lueckenlosen historischen Konfigurationsstand.
+
+### Priorisierte Befunde
+
+1. **Unbegruendeter Abschied bleibt bestehen.** 03.12., 13:19 Uhr: Drucker
+   startet nicht, roter Verteilerschalter dunkel. Auf die offene Frage zur
+   Steckdosenpruefung sagt der Kunde nur "Ah." Felix verabschiedet sich
+   unmittelbar. Endgrund: "Assistent hat das Gespraech beendet", 1:35.
+   Weder Loesung noch Abbruchwunsch oder Eskalation bestaetigt.
+   [Anruf](https://app.fonio.ai/inbox?id=af3aefae-cb3a-48d5-a5e1-abdc4a91afcd).
+2. **Sprachbarriere ohne brauchbare Uebergabe.** 05.12., 19:33 Uhr:
+   englischsprachiger Kunde meldet Kameraproblem und sagt mehrfach, dass er
+   Deutsch nicht versteht. Felix setzt deutsche Diagnosefragen fort und
+   behauptet, nur Deutsch zu sprechen. Kein abgeschlossener Rueckruf im
+   Protokoll. Sprachkonfiguration und gewuenschten Fallback klaeren;
+   nicht ohne Freigabe auf mehrsprachigen Betrieb umstellen.
+   [Anruf](https://app.fonio.ai/inbox?id=673fb5af-f300-40e7-b72a-5e8f2989aa34).
+3. **Rueckrufaktion doppelt.** 03.12., 16:22 Uhr, Papierlade: nach bereits
+   erfolgter Aktion loest ein weiteres "Ja" dieselbe Aktion erneut aus
+   (1:47 und 1:52). Erste Antwort: booking_number_missing, status=ok,
+   recorded=false; Weitergabe per SMS vorgesehen. Fonio zeigt eine versendete
+   Team-SMS. Dashboard-eintrag scheitert mit HTTP 404. Zwei Aktionen beweisen
+   hier weder zwei Tickets noch zwei SMS. Unnoetige Wiederholung unterbinden;
+   Protokollierung ohne Buchungsnummer separat pruefen.
+   [Anruf](https://app.fonio.ai/inbox?id=baa31045-3437-4f9e-ae31-323d140f9da0).
+4. **Mehrfachdruck zu pauschal zugesagt.** 05.12., 20:38 Uhr: Felix trennt
+   zwar aktuelles Ergebnisbild von verlassenen Aufnahmen, sagt aber bereits,
+   man koenne das sichtbare Foto nochmals drucken. Gebuchtes Drucklimit und
+   Multiprint fehlen. Laut bestaetigter Regel haengt dies vom gebuchten
+   Upgrade ab; Erfolg ist durch "Probiert erst mal" nicht bestaetigt.
+   [Anruf](https://app.fonio.ai/inbox?id=106bf5c3-46a4-493c-938e-b41d498f67dd).
+5. **Papierstau: unklarer Zustand und gebuendelte Anweisungen.** 05.12.,
+   17:29 Uhr: mehrere Schritte und Fragen in einer Antwort. Auf "Gibt es
+   noch eine Fehlermeldung?" folgt "Jap", dann "Prima" und Drucktest.
+   Kunde antwortet auf die Druckerfolgsfrage "Nein"; Gespraech endet ohne
+   nachgewiesene Loesung. Nicht als bestaetigt behobenen Papierstau werten.
+   [Anruf](https://app.fonio.ai/inbox?id=a205515a-6ab6-4baa-8640-3b503d2d0a4d).
+
+### Positive Stellen und Grenzen
+
+- 04.12., 17:00 Uhr: Kamerafehler nach einem Hard-Reset behoben. Felix prueft
+  nicht nur das verschwundene Symbol, sondern eine echte Aufnahme; Kunde
+  bestaetigt "Hat geklappt, super." Reset-Anleitung trotzdem nicht durchweg
+  sauber: anfangs verneinte Sichtbarkeit der Verteiler-LED wird nicht geklaert.
+  [Anruf](https://app.fonio.ai/inbox?id=3279f39d-7749-4298-a843-4539d576a06d).
+- 05.12., 10:57 Uhr: Rueckruf nach Strompruefung und Zustimmung einmal
+  ausgeloest; Dashboard-eintrag und Team-SMS laut Fonio erfolgreich. Das
+  beweist die Weitergabe, nicht einen tatsaechlich erfolgten Mitarbeiterrueckruf.
+  Der pauschale Rat zu Elektriker/Verteileraustausch ist nicht der freigegebene
+  Standardablauf. Im vorherigen Anruf wird ein abgelehnter Rueckruf respektiert.
+  [Rueckruf](https://app.fonio.ai/inbox?id=8175db84-0dfe-40a0-9e59-1e446ee4bf32).
+- Keine App-/QR-Faelle oder Nachtanrufe in diesen 13 Felix-Berichten;
+  Wirksamkeit der entsprechenden Aenderungen deshalb nicht beurteilbar.
+- Die Collage-Bestaetigungsfrage vom 04.12. ist kein nachgewiesener Defekt.
+  Lokaler session.py-Code zeigt "Nochmal/Weiter"; kein Kunden-Automatikschalter
+  im geprueften Ablauf. Das angebotene Einzelbild-Upgrade loest aber nicht
+  den Wunsch nach einer automatischen Vierer-Serie. Kunden-Softwareversion unbekannt.
+
+### Frankreich separat
+
+- 03.12.: Kunde fragt wiederholt nach Papiermenge und Nachlieferung. Marc
+  wiederholt stattdessen "15 Stunden" und spricht von Rollen/Kassetten.
+  Die Mengen-/Materialaussagen hier nicht als richtig bestaetigt; dafuer
+  fehlen gepruefte FR-Produktvorgaben. Nachlieferung nur per E-Mail verwiesen.
+  [Anruf](https://app.fonio.ai/inbox?id=72344932-887c-4f0d-887d-92f372a3e639).
+- 30.11./01.12.: derselbe Anrufer meldet ausgebliebene DPD-Abholung,
+  bereits vier E-Mails und fehlende Transportmoeglichkeit. Marc empfiehlt
+  zunaechst eine weitere Mail, anschliessend Warten. Keine geloeste Abholung
+  oder nachgewiesene menschliche Uebernahme im Gespraech.
+  [Folgeanruf](https://app.fonio.ai/inbox?id=872ce71a-f71b-4f82-b352-0db1ba9fdf96).
+
+Nur Pruefprotokoll fortgeschrieben. Keine Live-Einstellungen, Prompts,
+Kundenaktionen oder Software geaendert. Keine Loesungsquote aus den
+unterschiedlichen Anliegen und unvollstaendigen Ergebnissen ableiten.
 
 ## Live-Aktualisierung vom 30.11.2026
 
